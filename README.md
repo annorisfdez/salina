@@ -8,20 +8,20 @@
 
 <br />
 
-<a href="https://annoris.github.io/salina/">
+<a href="https://annorisfdez.github.io/salina/">
   <img src="https://img.shields.io/badge/LAUNCH_LIVE_EXPERIENCE-070C09?style=for-the-badge&logo=vercel&logoColor=C9F25C&labelColor=070C09&color=C9F25C" alt="Launch Live Experience" height="38" />
 </a>
 &nbsp;
-<a href="https://github.com/annoris/salina">
+<a href="https://github.com/annorisfdez/salina">
   <img src="https://img.shields.io/badge/STAR_ON_GITHUB-070C09?style=for-the-badge&logo=github&logoColor=F6F2E9&labelColor=070C09&color=1B241E" alt="Star on GitHub" height="38" />
 </a>
 
 <br />
 <br />
 
-[![GitHub Stars](https://img.shields.io/github/stars/annoris/salina?style=flat-square&color=C9F25C&labelColor=070C09)](https://github.com/annoris/salina/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/annoris/salina?style=flat-square&color=E4B85C&labelColor=070C09)](https://github.com/annoris/salina/network/members)
-[![GitHub Issues](https://img.shields.io/github/issues/annoris/salina?style=flat-square&color=E85D2A&labelColor=070C09)](https://github.com/annoris/salina/issues)
+[![GitHub Stars](https://img.shields.io/github/stars/annoris/salina?style=flat-square&color=C9F25C&labelColor=070C09)](https://github.com/annorisfdez/salina/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/annoris/salina?style=flat-square&color=E4B85C&labelColor=070C09)](https://github.com/annorisfdez/salina/network/members)
+[![GitHub Issues](https://img.shields.io/github/issues/annoris/salina?style=flat-square&color=E85D2A&labelColor=070C09)](https://github.com/annorisfdez/salina/issues)
 ![React 19](https://img.shields.io/badge/React-19-070C09?style=flat-square&logo=react&logoColor=61DAFB&labelColor=070C09)
 ![Vite 6](https://img.shields.io/badge/Vite-6-070C09?style=flat-square&logo=vite&logoColor=C9F25C&labelColor=070C09)
 ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-070C09?style=flat-square&logo=tailwindcss&logoColor=38BDF8&labelColor=070C09)
@@ -30,11 +30,11 @@
 
 <br />
 
-<a href="https://annoris.github.io/salina/">
+<a href="https://annorisfdez.github.io/salina/">
   <img src="./salina/salina-preview.gif" alt="SALINA Live Experience" width="100%" />
 </a>
 
-*Full scroll choreography, pinned CSS mask reveal, and live SVG Margarita Craft Builder running at 60 FPS — [explore the live build](https://annoris.github.io/salina/).*
+*Full scroll choreography, pinned CSS mask reveal, and live SVG Margarita Craft Builder running at 60 FPS — [explore the live build](https://annorisfdez.github.io/salina/).*
 
 </div>
 
@@ -234,11 +234,11 @@ If this build sparked an idea for your next motion-driven interface, share it wi
 
 <div align="center">
 
-<a href="https://twitter.com/intent/tweet?text=Just%20explored%20SALINA%20%E2%80%94%20an%20Agave%20%26%20Margarita%20Atelier%20built%20with%20React%2019%2C%20Vite%206%2C%20Tailwind%20CSS%204%20%26%20GSAP%203.13%20(Scroll-scrubbed%20video%2C%20SplitText%2C%20CSS%20Mask%20Reveal%20%2B%20live%20SVG%20Craft%20Builder).%0A%0ALive%20demo%3A%20https%3A%2F%2Fannoris.github.io%2Fsalina%2F%0ARepo%3A%20https%3A%2F%2Fgithub.com%2Fannoris%2Fsalina%0A%0A%23GSAP%20%23React19%20%23WebDesign%20%23Awwwards%20%23CreativeCoding%20%23TailwindCSS">
+<a href="https://twitter.com/intent/tweet?text=Just%20explored%20SALINA%20%E2%80%94%20an%20Agave%20%26%20Margarita%20Atelier%20built%20with%20React%2019%2C%20Vite%206%2C%20Tailwind%20CSS%204%20%26%20GSAP%203.13%20(Scroll-scrubbed%20video%2C%20SplitText%2C%20CSS%20Mask%20Reveal%20%2B%20live%20SVG%20Craft%20Builder).%0A%0ALive%20demo%3A%20https%3A%2F%2Fannorisfdez.github.io%2Fsalina%2F%0ARepo%3A%20https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fsalina%0A%0A%23GSAP%20%23React19%20%23WebDesign%20%23Awwwards%20%23CreativeCoding%20%23TailwindCSS">
   <img src="https://img.shields.io/badge/SHARE_ON_X-070C09?style=for-the-badge&logo=x&logoColor=F6F2E9&labelColor=070C09&color=1B241E" alt="Share on X" height="34" />
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannoris%2Fsalina">
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fsalina">
   <img src="https://img.shields.io/badge/SHARE_ON_LINKEDIN-070C09?style=for-the-badge&logo=linkedin&logoColor=C9F25C&labelColor=070C09&color=1B241E" alt="Share on LinkedIn" height="34" />
 </a>
 
@@ -247,5 +247,5 @@ If this build sparked an idea for your next motion-driven interface, share it wi
 ---
 
 <div align="center">
-  <sub>Crafted with precision by <a href="https://github.com/annoris">annoris</a> · Explore the live experience at <a href="https://annoris.github.io/salina/">annoris.github.io/salina</a></sub>
+  <sub>Crafted with precision by <a href="https://github.com/annorisfdez">annoris</a> · Explore the live experience at <a href="https://annorisfdez.github.io/salina/">annorisfdez.github.io/salina</a></sub>
 </div>
